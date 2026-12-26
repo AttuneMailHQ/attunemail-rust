@@ -1,0 +1,22 @@
+[package]
+name = "attunemail"
+version = "1.7.0"
+authors = ["support@attunemail.com"]
+description = "An Edit email content key reads and changes linked draft emails only. A standalone Company brief key reads company facts and record links. Use a separate live workspace key to access customer context, drafts, tasks and delivery directly or via MCP. Send customer events and sync contacts from your own software. Event write keys and contact sync secrets are separate. Choose one credential supported by the operation."
+license = "LicenseRef-AttuneMail"
+edition = "2021"
+
+[dependencies]
+serde = { version = "^1.0", features = ["derive"] }
+serde_with = { version = "^3.8", default-features = false, features = ["base64", "std", "macros"] }
+serde_json = "^1.0"
+serde_repr = "^0.1"
+url = "^2.5"
+uuid = { version = "^1.8", features = ["serde", "v4"] }
+percent-encoding = "^2.3"
+reqwest = { version = "^0.13", default-features = false, features = ["json", "multipart", "query", "form"] }
+
+[features]
+default = ["native-tls"]
+native-tls = ["reqwest/native-tls"]
+rustls = ["reqwest/rustls"]
