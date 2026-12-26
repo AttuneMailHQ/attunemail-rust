@@ -31,4 +31,4 @@ Saving a draft leaves delivery and workflow publication under your control.
 
 Use a separate configuration for each permission. For unsigned customer events, use only `bearer_access_token` to avoid sending duplicate key headers. For signed requests, sign the exact bytes of the transmitted body. Check [authentication and endpoint requirements](https://www.attunemail.com/docs/api-reference).
 
-Generated from the [public OpenAPI specification](https://www.attunemail.com/openapi.json) using OpenAPI Generator’s `rust` target. [SDK index and generator settings](https://github.com/AttuneMailHQ/attunemail-sdks).
+Generated from the [public OpenAPI specification](https://www.attunemail.com/openapi.json) using OpenAPI Generator’s `rust` target.
